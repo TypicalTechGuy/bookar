@@ -1,0 +1,58 @@
+{
+	"name": "slopmaxxing",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"db:push": "drizzle-kit push",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "drizzle-kit migrate",
+		"db:seed": "tsx scripts/seed.ts",
+		"db:inspect": "tsx scripts/inspect.ts",
+		"db:studio": "drizzle-kit studio"
+	},
+	"devDependencies": {
+		"@lucide/svelte": "^1.56.0",
+		"@sveltejs/adapter-auto": "^8.0.0",
+		"@sveltejs/kit": "^3.0.0",
+		"@sveltejs/vite-plugin-svelte": "^7.2.0",
+		"@tailwindcss/vite": "^4.3.0",
+		"@types/better-sqlite3": "^9.6.0",
+		"@types/node": "^26.6.11",
+		"dotenv": "^18.0.10",
+		"drizzle-kit": "^0.31.11",
+		"svelte": "^5.57.1",
+		"svelte-check": "^4.6.0",
+		"tailwindcss": "^4.3.0",
+		"tsx": "^4.23.15",
+		"typescript": "^6.0.3",
+		"vite": "^8.3.0"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*",
+		"#lib/data": "./src/lib/data.ts",
+		"#lib/status": "./src/lib/status.ts",
+		"#lib/server/bookings": "./src/lib/server/bookings.ts",
+		"#lib/server/admin": "./src/lib/server/admin.ts",
+		"#lib/server/payments": "./src/lib/server/payments.ts",
+		"#lib/server/overview": "./src/lib/server/overview.ts",
+		"#lib/server/vehicleStatus": "./src/lib/server/vehicleStatus.ts",
+		"#lib/server/settings": "./src/lib/server/settings.ts",
+		"#lib/server/reviews": "./src/lib/server/reviews.ts",
+		"#lib/server/auth": "./src/lib/server/auth.ts",
+		"#lib/server/password": "./src/lib/server/password.ts",
+		"#lib/actions/reveal": "./src/lib/actions/reveal.ts"
+	},
+	"dependencies": {
+		"better-sqlite3": "^13.2.0",
+		"drizzle-orm": "^0.45.4",
+		"postgres": "^4.2.0"
+	}
+}
