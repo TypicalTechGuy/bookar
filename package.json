@@ -15,11 +15,12 @@
 		"db:migrate": "drizzle-kit migrate",
 		"db:seed": "tsx scripts/seed.ts",
 		"db:inspect": "tsx scripts/inspect.ts",
-		"db:studio": "drizzle-kit studio"
+		"db:studio": "drizzle-kit studio",
+		"start": "node build"
 	},
 	"devDependencies": {
 		"@lucide/svelte": "^1.56.0",
-		"@sveltejs/adapter-auto": "^8.0.0",
+		"@sveltejs/adapter-node": "^6.0.6",
 		"@sveltejs/kit": "^3.0.0",
 		"@sveltejs/vite-plugin-svelte": "^7.2.0",
 		"@tailwindcss/vite": "^4.3.0",
@@ -54,5 +55,8 @@
 		"better-sqlite3": "^13.2.0",
 		"drizzle-orm": "^0.45.4",
 		"postgres": "^4.2.0"
+	},
+	"engines": {
+		"node": ">=20"
 	}
 }
